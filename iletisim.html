@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soru ve Atölye | Bitki Rehberi</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<p class="marka">Evde Bitki ve Sukulent Rehberi</p>
+<nav aria-label="Ana menü"><ul>
+<li><a href="index.html">Ana Sayfa</a></li>
+<li><a href="bitkiler.html">Bitki Türleri</a></li>
+<li><a href="bakim.html">Bakım Tablosu</a></li>
+<li><a href="iletisim.html" class="aktif">Soru ve Atölye</a></li>
+</ul></nav>
+</header>
+<main>
+<h1>Soru sorun, atölyeye katılın</h1>
+<section><h2>Soru-cevap formu</h2>
+<form action="#" method="post">
+<label for="ad">Adınız<input type="text" id="ad" name="ad" placeholder="Adınızı yazın" required></label>
+<label for="eposta">E-posta<input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required></label>
+<label for="bitki">Bitki türü<select id="bitki" name="bitki" required><option value="">Seçin</option><option>Sukulent</option><option>Çiçekli</option><option>Aromatik</option><option>Yaprak bitkisi</option></select></label>
+<label for="soru">Sorunuz<textarea id="soru" name="soru" rows="4" placeholder="Bitkinizdeki sorunu anlatın" required></textarea></label>
+<button type="submit">Soruyu gönder</button>
+</form></section>
+<section><h2>Atölye katılım formu</h2>
+<form action="#" method="post">
+<label for="a-ad">Ad soyad<input type="text" id="a-ad" name="ad_soyad" placeholder="Ad soyad" required></label>
+<label for="a-eposta">E-posta<input type="email" id="a-eposta" name="eposta" placeholder="ornek@mail.com" required></label>
+<label for="a-tarih">Katılmak istediğiniz tarih<input type="date" id="a-tarih" name="tarih" required></label>
+<label for="a-kisi">Kişi sayısı<input type="number" id="a-kisi" name="kisi" min="1" max="5" value="1" required></label>
+<button type="submit">Kaydımı tamamla</button>
+</form></section>
+</main>
+<footer><p>&copy; 2026 Evde Bitki ve Sukulent Rehberi</p></footer>
+</body>
+</html>
