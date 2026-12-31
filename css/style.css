@@ -123,6 +123,8 @@ a { color: var(--yesil); font-weight: 600; }
 }
 .kahraman img {
   flex: 1 1 280px;
+  width: min(100%, 420px);
+  height: auto;
   max-width: 100%;
   border-radius: 24px;
   box-shadow: var(--golge-buyuk);
@@ -159,6 +161,8 @@ section > .duzen > article { background: var(--yesil-acik); box-shadow: none; }
 .duzen-yan { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; align-items: start; }
 .duzen-yan > * { margin-bottom: 0; }
 aside { background: #fff7ee; border-top-color: var(--toprak); }
+aside img { width: 100%; border-radius: 8px; margin-top: 12px; }
+section .tablo-kap + h3 { margin-top: 20px; }
 
 /* Galeri */
 .galeri { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }

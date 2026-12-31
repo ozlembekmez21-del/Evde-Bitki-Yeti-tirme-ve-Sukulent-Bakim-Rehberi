@@ -15,7 +15,7 @@ Web Tasarımı dersi projesi (HTML5 + CSS3, JavaScript yok).
 ```
 index.html, hakkimizda.html, rehber.html, atolye.html, iletisim.html
 css/style.css
-images/ (sukulent.svg, yaprak.svg, saksi.svg, sukulent-foto.webp)
+images/ (sukulent.svg, yaprak.svg, saksi.svg)
 ```
 
 ## Kullanılan teknikler
@@ -23,6 +23,6 @@ Semantik etiketler (header, nav, main, section, article, aside, footer), thead/t
 ul/ol listeleri, label ile ilişkili formlar (required, placeholder, pattern), harici CSS, Flexbox ve Grid.
 
 Canlı yayın: GitHub Pages (Settings > Pages > main / root)
-Canlı bağlantı: https://ozlembekmez21-del.github.io/bitki-rehberi/
+Canlı bağlantı: https://ozlembekmez21-del.github.io/Evde-Bitki-Yeti-tirme-ve-Sukulent-Bakim-Rehberi/
 
-Görsel kaynakları: SVG çizimler projeye özgüdür; `sukulent-foto.webp` fotoğrafı bir blogdan alınmıştır.
+Görsel kaynakları: Tüm SVG çizimler bu proje için hazırlanmıştır.
